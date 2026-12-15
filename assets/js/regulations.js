@@ -32,6 +32,16 @@
     "international-convention": "国際条約"
   };
 
+  const publisherLinks = {
+    "domestic-dangerous-goods-notification": { url: "https://www.mlit.go.jp/maritime/maritime_fr8_000016.html", label: "国土交通省の掲載ページ" },
+    "international-imdg": { url: "https://www.imo.org/en/publications/pages/imdg%20code.aspx", label: "IMOの版情報・Supplement" }
+  };
+  const storedPdfLabels = {
+    "domestic-dangerous-goods-notification": "システム登録の危告示PDF",
+    "domestic-radioactive-material-transport": "システム登録の放告示PDF",
+    "international-imdg": "改正決議PDF（MSC.556(108)、統合版ではありません）"
+  };
+
   function render(items) {
     if (!items.length) {
       return '<div class="empty-state"><strong>登録データがありません</strong></div>';
@@ -54,10 +64,14 @@
           </div>`
         : "";
       const sourceLink = sourceUrl
-        ? `<a class="regulation-source-link" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">公的原典を開く ↗</a>`
+        ? `<a class="regulation-source-link" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(storedPdfLabels[item.regulationId] || "公的原典を開く")} ↗</a>`
+        : "";
+      const publisher = publisherLinks[item.regulationId];
+      const publisherLink = publisher
+        ? '<a class="regulation-source-link" href="' + escapeHtml(publisher.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(publisher.label) + ' ↗</a>'
         : "";
       const sourceArea = sourceLink || sourceAttribution
-        ? `<div class="regulation-source-area">${sourceLink}${sourceAttribution}</div>`
+        ? `<div class="regulation-source-area">${publisherLink}${sourceLink}${sourceAttribution}</div>`
         : "";
 
       const identifiers = [

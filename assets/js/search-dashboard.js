@@ -18,6 +18,20 @@
   const deletePresetButton = document.getElementById("deleteSearchPreset");
   const exportCsvButton = document.getElementById("exportSearchCsv");
 
+  const imdgSource = document.getElementById("searchImdgSource");
+  function refreshReferenceVisibility() {
+    if (!imdgSource) return;
+    let show = true;
+    try { show = window.ISSStorage?.getShowImdgReferences?.() !== false; } catch (_) {}
+    imdgSource.hidden = !show;
+  }
+  refreshReferenceVisibility();
+  window.addEventListener("pageshow", refreshReferenceVisibility);
+  window.addEventListener("iss:imdg-visibility-change", refreshReferenceVisibility);
+  window.addEventListener("storage", event => {
+    if (!event.key || event.key === "iss-show-imdg-references") refreshReferenceVisibility();
+  });
+
   const fields = {
     unNumber: document.getElementById("filterUnNumber"),
     class: document.getElementById("filterClass"),

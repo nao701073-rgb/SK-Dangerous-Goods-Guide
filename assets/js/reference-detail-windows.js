@@ -51,6 +51,18 @@
         node.addEventListener("click", event => {
           event.preventDefault();
           event.stopPropagation();
+          if (node.matches("[data-ai-guide-favorite]")) {
+            // Favoriting replaces the source card. Refer to its current button, not the detached clone source.
+            const current = document.querySelector(".ai-guide-card " + selector);
+            if (!current) return;
+            current.click();
+            const updated = document.querySelector(".ai-guide-card " + selector);
+            if (!updated) { close(); return; }
+            node.textContent = updated.textContent;
+            node.setAttribute("aria-pressed", updated.getAttribute("aria-pressed") || "false");
+            lastTrigger = updated.closest(".ai-guide-card")?.querySelector("summary") || lastTrigger;
+            return;
+          }
           const isSourceOpen = node.matches("[data-imdg-source-section], [data-ai-source-id], [data-image-src]");
           if (isSourceOpen) {
             modal.hidden = true;
