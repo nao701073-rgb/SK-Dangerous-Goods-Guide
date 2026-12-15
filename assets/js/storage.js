@@ -3241,6 +3241,7 @@
           serverId,
           serverVersion: Number(row.version || 1),
           applicationNumber: row.application_number || row.applicationNumber || "",
+          applicationYear: [serverCaseData.applicationYear, row.application_year, row.applicationYear, target?.applicationYear].map(v => String(v ?? "").trim()).find(v => /^\d{4}$/.test(v)) || "",
           shipper: serverCaseData.shipper || row.shipper || "",
           applicantName: serverCaseData.applicantName || "",
           loadingPort: serverCaseData.loadingPort || "",

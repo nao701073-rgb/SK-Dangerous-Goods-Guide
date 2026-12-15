@@ -14,6 +14,13 @@
     return new Blob([array], { type: mime });
   };
 
+  function withApplicationYear(caseData, candidate) {
+    const next = { ...(caseData || {}) };
+    const year = String(candidate || next.applicationYear || "").trim();
+    if (/^\d{4}$/.test(year)) next.applicationYear = year;
+    return next;
+  }
+
   async function syncItem(item) {
     const p = item.payload || {};
     if (item.entity === "application") {
@@ -25,7 +32,7 @@
           cargoName: p.cargoName || "",
           note: p.note || "",
           status: p.status || "active",
-          caseData: p.caseData || { applicantName:p.applicantName||"", shipper:p.shipper||"", loadingPort:p.loadingPort||"", dischargePort:p.dischargePort||"", containerType:p.containerType||"", cargoItems:Array.isArray(p.cargoItems)?p.cargoItems:[] },
+          caseData: withApplicationYear(p.caseData || { applicantName:p.applicantName||"", shipper:p.shipper||"", loadingPort:p.loadingPort||"", dischargePort:p.dischargePort||"", containerType:p.containerType||"", cargoItems:Array.isArray(p.cargoItems)?p.cargoItems:[] }, p.applicationYear),
           officeId: p.officeId
         });
         window.ISSStorage.setApplicationServerId(p.id || item.id, result.application.id, result.application.version || 1);
@@ -37,7 +44,7 @@
       if (item.action === "update") {
         const result = await window.ISSApi.updateApplication(serverId, {
           applicationNumber: p.applicationNumber || local?.applicationNumber || "", shipper: p.shipper || "", cargoName: p.cargoName || "", note: p.note || "", status: p.status || "active",
-          caseData: p.caseData || local?.caseData || { applicantName:p.applicantName||local?.applicantName||"", shipper:p.shipper||local?.shipper||"", loadingPort:p.loadingPort||local?.loadingPort||"", dischargePort:p.dischargePort||local?.dischargePort||"", containerType:p.containerType||local?.containerType||"", cargoItems:Array.isArray(p.cargoItems)?p.cargoItems:(local?.cargoItems||[]) },
+          caseData: withApplicationYear(p.caseData || local?.caseData || { applicantName:p.applicantName||local?.applicantName||"", shipper:p.shipper||local?.shipper||"", loadingPort:p.loadingPort||local?.loadingPort||"", dischargePort:p.dischargePort||local?.dischargePort||"", containerType:p.containerType||local?.containerType||"", cargoItems:Array.isArray(p.cargoItems)?p.cargoItems:(local?.cargoItems||[]) }, p.applicationYear || local?.applicationYear),
           version: Number(p.serverVersion || local?.serverVersion || 1),
           changeReason: p.changeReason || "オフライン入力の同期反映"
         });
