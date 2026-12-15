@@ -833,6 +833,17 @@
     return `<section class="ai-guide-mistakes"><h4>よくある誤り</h4><ul>${uniqueMistakes.map(point => `<li>${escapeHtml(point)}</li>`).join("")}</ul></section>`;
   }
 
+  function aiPublisherPdf(item) {
+    // The issuing organizations' PDF files match the registered originals.
+    const publishers = {
+      "../references/originals/imdg-code-amendment-42-24-msc556-108.pdf": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.556%28108%29.pdf",
+      "../references/originals/ctu-code-ja.pdf": "https://www.mlit.go.jp/common/001095030.pdf"
+    };
+    const pdf = publishers[item?.sourcePdfPath];
+    const page = Number(item?.sourcePdfPage);
+    return pdf && Number.isSafeInteger(page) && page > 0 ? pdf + "#page=" + page + "&zoom=page-fit" : "";
+  }
+
   function renderAiGuides() {
     const query = normalize(aiQueryInput.value);
     const category = aiCategorySelect.value;
@@ -864,6 +875,7 @@
 
     aiList.innerHTML = filtered.map(item => {
       const state = readAiProgress()[item.id] || {};
+      const publisherPdf = aiPublisherPdf(item);
       return `
       <details class="ai-guide-card ${state.favorite ? "is-favorite" : ""}" data-ai-guide-id="${escapeHtml(item.id)}">
         <summary>
@@ -877,7 +889,7 @@
             <h3>${escapeHtml(item.title)}</h3>
             <p>${escapeHtml(item.aiSummary)}</p>
           </div>
-          <span class="ai-guide-expand">詳細</span>
+          ${publisherPdf ? `<a class="ai-guide-expand" data-ai-pdf-link href="${escapeHtml(publisherPdf)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(item.title)}の詳細PDFを別画面で開く">詳細</a>` : '<span class="ai-guide-expand">詳細</span>'}
         </summary>
 
         <div class="ai-guide-detail">
@@ -893,7 +905,7 @@
           </aside>
 
           ${renderComparisonPanel(item, item.category === "ctu" ? "CTU Code" : "IMDG Code")}
-          <button class="reference-open-link" type="button" data-ai-source-id="${escapeHtml(item.id)}">具体的な原文条項を表示</button>
+          ${publisherPdf ? `<a class="reference-open-link" href="${escapeHtml(publisherPdf)}" target="_blank" rel="noopener noreferrer">原文PDFを別画面で開く</a>` : '<span>発行元PDFの参照ページを確認できません。</span>'}
           <div class="ai-guide-actions ai-guide-actions--simple">
             <button type="button" data-ai-guide-favorite="${escapeHtml(item.id)}" aria-pressed="${Boolean(state.favorite)}">${state.favorite ? "★ お気に入り解除" : "☆ お気に入り"}</button>
           </div>

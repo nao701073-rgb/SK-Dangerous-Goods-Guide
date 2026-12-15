@@ -99,6 +99,7 @@
   }
 
   document.addEventListener("click", event => {
+    if (event.target.closest("[data-ai-pdf-link]")) return;
     const summary = event.target.closest(".training-guide-card > summary, .imdg-clause-card > summary, .ai-guide-card > summary");
     if (!summary) return;
     const card = summary.parentElement;
