@@ -24,7 +24,7 @@
   window.addEventListener('sk:ctu-excel-imported',e=>syncImportedToQuick(e.detail||{}));
   $('quickMaterialCategory')?.addEventListener('change',repairMaterial);
   $('quickMethod')?.addEventListener('change',repairMaterial);
-  $('quickCalcBtn')?.addEventListener('click',()=>{syncImportedToQuick();repairMaterial();},true);
+  $('quickCalcBtn')?.addEventListener('click',repairMaterial,true);
   window.addEventListener('error',e=>{const m=String(e?.message||'');if(/quick|calc|lashing|secur|msl|ctu/i.test(m))showError(`算出処理を確認できませんでした：${m}`)});
   document.documentElement.style.scrollBehavior='auto';
   repairMaterial();

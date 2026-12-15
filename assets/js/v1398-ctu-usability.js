@@ -64,7 +64,7 @@ function refreshOutcomeEmphasis(){
  if(worst){
    const nodes=[...worst.childNodes];
    const first=nodes.find(n=>n.nodeType===Node.TEXT_NODE&&n.textContent.trim());
-   if(first) first.textContent='重点確認方向 ';
+   if(first && first.textContent.trim()!=='重点確認方向') first.textContent='重点確認方向 ';
    let small=worst.querySelector('.v1398-worst-note');
    if(!small){small=document.createElement('small');small.className='v1398-worst-note';small.textContent='余裕／不足量が最も小さい方向';worst.appendChild(small)}
  }
