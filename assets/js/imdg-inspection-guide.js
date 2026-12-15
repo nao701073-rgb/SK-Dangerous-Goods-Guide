@@ -151,25 +151,11 @@
           <label>個人メモ<textarea class="training-guide-note" data-guide-note="${escapeHtml(item.id)}" placeholder="確認事項や社内運用メモ">${escapeHtml(state.note || "")}</textarea></label>
 
           <section>
-            <h4>元資料の図・写真・表の要約</h4>
-            <p class="training-guide-gallery-note">同じページを重複表示せず、元資料から選定した各ページを1枚ずつ掲載しています。画像を押すと拡大でき、文字・数値・凡例・脚注を確認できます。</p>
-            <div class="training-guide-gallery">
-              ${(item.images || []).map(image => `
-                <figure class="training-guide-figure">
-                  <button class="training-guide-image-button" type="button"
-                          data-image-src="${escapeHtml(image.src)}"
-                          data-image-caption="${escapeHtml(image.caption)}（PDF ${escapeHtml(image.page)}ページ）">
-                    <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.caption)}" loading="lazy">
-                  </button>
-                  <figcaption>
-                    <div class="training-guide-figure-label">元資料ページ</div>
-                    <strong>${escapeHtml(image.caption)}</strong>
-                    <span>PDF ${escapeHtml(image.page)}ページ</span>
-                    <p>${escapeHtml(image.summary || `${image.caption}について、元資料の構成・表示例・判断上のポイントを視覚的に確認できます。`)}</p>
-                    ${Array.isArray(image.checkPoints) && image.checkPoints.length ? `<div class="training-guide-figure-checks"><b>この画像で確認する点</b><ul>${image.checkPoints.map(point => `<li>${escapeHtml(point)}</li>`).join("")}</ul></div>` : ""}
-                  </figcaption>
-                </figure>`).join("")}
-            </div>
+            <h4>元資料の図・写真・表の参照ページ</h4>
+            <p class="training-guide-gallery-note">図版と原本PDFは公開許諾を確認できていないため、この公開版には掲載していません。</p>
+            <ul>
+              ${(item.images || []).map(image => `<li>PDF ${escapeHtml(image.page)}ページ：${escapeHtml(image.caption)}</li>`).join("")}
+            </ul>
           </section>
         </div>
       </details>
@@ -177,37 +163,7 @@
     updateProgressSummary();
   }
 
-  function openLightbox(src, caption) {
-    const overlay = document.createElement("div");
-    overlay.className = "training-guide-lightbox";
-    overlay.innerHTML = `
-      <div class="training-guide-lightbox__dialog" role="dialog" aria-modal="true" aria-label="参考画像の拡大表示">
-        <div class="training-guide-lightbox__header">
-          <strong>${escapeHtml(caption)}</strong>
-          <button type="button" aria-label="閉じる">×</button>
-        </div>
-        <div class="training-guide-lightbox__body">
-          <img src="${escapeHtml(src)}" alt="${escapeHtml(caption)}">
-        </div>
-      </div>
-    `;
-    document.body.appendChild(overlay);
-    const close = () => overlay.remove();
-    overlay.querySelector("button").addEventListener("click", close);
-    overlay.addEventListener("click", event => {
-      if (event.target === overlay) close();
-    });
-    document.addEventListener("keydown", function onKey(event) {
-      if (event.key === "Escape") {
-        close();
-        document.removeEventListener("keydown", onKey);
-      }
-    });
-  }
-
   list.addEventListener("click", event => {
-    const imageButton = event.target.closest(".training-guide-image-button");
-    if (imageButton) { openLightbox(imageButton.dataset.imageSrc, imageButton.dataset.imageCaption); return; }
     const completeButton = event.target.closest("[data-guide-complete]");
     if (completeButton) { const state=getState(completeButton.dataset.guideComplete); patchState(completeButton.dataset.guideComplete,{ completed: !state.completed }); render(); return; }
     const favoriteButton = event.target.closest("[data-guide-favorite]");

@@ -448,8 +448,8 @@
 <div><label for="quickDirection">対象方向</label><select id="quickDirection"><option selected="" value="">作用方向を選択してください</option><option value="all">各評価方向に同じ有効本数を適用（要確認）</option><option value="forward">前方（前壁側）</option><option value="rear">後方（扉・後壁側）</option><option value="left">左方向</option><option value="right">右方向</option></select></div>
 <div><label for="quickCount">数量（本数）</label><input id="quickCount" min="0" step="1" type="number" value="2"/></div>
 <div><label for="quickStrength" id="quickStrengthLabel">固縛材MSL（1本当たり・kN）</label><input id="quickStrength" min="0" step="0.1" type="number" value=""/></div>
-<div class="quick-field" id="quickCargoMslField"><label for="quickCargoMsl">貨物側取付部MSL（kN）</label><input id="quickCargoMsl" min="0" step="0.1" type="number" value="20"/></div>
-<div class="quick-field" id="quickCtuMslField"><label for="quickCtuMsl">CTU側固縛点MSL（kN）</label><input id="quickCtuMsl" min="0" step="0.1" type="number" value="10"/></div>
+<div class="quick-field" id="quickCargoMslField"><label for="quickCargoMsl">貨物側取付部MSL（kN）</label><input id="quickCargoMsl" min="0" step="0.1" type="number" value="" placeholder="銘板・仕様書等の確認値"/></div>
+<div class="quick-field" id="quickCtuMslField"><label for="quickCtuMsl">CTU側固縛点MSL（kN）</label><input id="quickCtuMsl" min="0" step="0.1" type="number" value="" placeholder="銘板・仕様書等の確認値"/></div>
 <div class="quick-field" id="quickAngleField"><label for="quickAngle">鉛直角（°）</label><input id="quickAngle" max="90" min="0" step="1" type="number" value="45"/></div>
 <div class="quick-field" hidden="" id="quickBasisField"><label for="quickBasis">強度の根拠</label><input id="quickBasis" placeholder="例：メーカー仕様書、試験成績、材種・等級・断面寸法" type="text"/></div>
 </div>
@@ -841,7 +841,7 @@
 <script src="../assets/js/application-case-common.js?v=529"></script>
 <script src="../assets/js/v1391-ctu-application-number-registration-link.js?v=1391"></script>
 <script async src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
-<script src="../assets/js/ctu-excel-route-import.js?v=1391"></script>
+<script src="../assets/js/ctu-excel-route-import.js?v=20261215-public5"></script>
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/heic-to@1.5.2/dist/iife/heic-to.js"></script>
 <script src="../assets/js/image-format-support.js?v=479"></script>
 <script src="../data/securing-msl-reference.js?v=538"></script>
@@ -864,7 +864,7 @@
 <script defer src="../assets/js/v133-ctu-upload.js?v=133"></script>
 <script defer src="../assets/js/v135-ctu-stability.js?v=20261215-public3"></script>
 <script defer src="../assets/js/v137-ctu-usability.js?v=13108"></script>
-<script defer src="../assets/js/v1379-ctu-msl-material-linkage.js?v=13108"></script>
+<script defer src="../assets/js/v1379-ctu-msl-material-linkage.js?v=20261215-public5"></script>
 <script defer src="../assets/js/v137-prototype-ui.js?v=139"></script>
 <script defer src="../assets/js/v140-photo-ai-editable.js?v=140"></script>
 <script defer src="../assets/js/v141-photo-ai-container-fit.js?v=143"></script>
@@ -888,7 +888,7 @@
 <script defer src="../assets/js/v13101-ctu-print-state.js?v=20261215-public3"></script>
 <script defer src="../assets/js/v13102-ctu-expanded-print-state.js?v=13102"></script>
 <script defer src="../assets/js/v13103-ctu-actionable-confirmation-guide.js?v=13109"></script>
-<script defer src="../assets/js/v13103-ctu-material-strength-linkage.js?v=13103"></script>
+<script defer src="../assets/js/v13103-ctu-material-strength-linkage.js?v=20261215-public5"></script>
 <script defer src="../assets/js/v13104-ctu-timber-dimensions-ai.js?v=13104"></script>
 <script defer src="../assets/js/v13105-ctu-guided-usability.js?v=13105"></script>
 <script defer src="../assets/js/v13106-ctu-confirmation-retention.js?v=13109"></script>

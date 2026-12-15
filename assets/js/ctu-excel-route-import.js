@@ -184,8 +184,9 @@
     const rows=[];
     workbook.SheetNames.forEach(sheet=>{
       const ws=workbook.Sheets[sheet];
-      const matrix=window.XLSX.utils.sheet_to_json(ws,{header:1,defval:'',raw:false,blankrows:false});
-      matrix.forEach((cells,index)=>rows.push({sheet,row:index+1,cells:cells.map(text)}));
+      const start=ws?.['!ref']?window.XLSX.utils.decode_range(ws['!ref']).s:{r:0,c:0};
+      const matrix=window.XLSX.utils.sheet_to_json(ws,{header:1,defval:'',raw:false,blankrows:true});
+      matrix.forEach((cells,index)=>{const normalized=cells.map(text);if(normalized.some(Boolean))rows.push({sheet,row:start.r+index+1,columnOffset:start.c,cells:normalized});});
     });
     return rows;
   }
@@ -210,7 +211,7 @@
             }
           }
           value=cleanValue(value,patterns);
-          if(value&&!patterns.some(p=>p.test(key(value))))return {value,sheet:row.sheet,row:row.row,column:c+1};
+          if(value&&!patterns.some(p=>p.test(key(value))))return {value,label:normalized,sheet:row.sheet,row:row.row,column:(row.columnOffset||0)+c+1};
         }
       }
     }
@@ -249,8 +250,8 @@
 
   function extractFields(rows,cargoRows){
     const patterns={
-      loadingPort:[/^船積港$/,/^積出港$/,/^積港$/,/^積地$/,/^portofloading$/,/^loadingport$/,/^pol$/],
-      dischargePort:[/^陸揚港$/,/^揚港$/,/^揚地$/,/^仕向港$/,/^portofdischarge$/,/^dischargeport$/,/^pod$/],
+      loadingPort:[/^船積港$/,/^船積地$/,/^積出港$/,/^積港$/,/^積地$/,/^portofloading$/,/^loadingport$/,/^pol$/],
+      dischargePort:[/^陸揚港$/,/^陸揚地$/,/^揚港$/,/^揚地$/,/^仕向港$/,/^portofdischarge$/,/^dischargeport$/,/^pod$/],
       refNo:[/^申請番号$/,/^案件番号$/,/^受付番号$/,/^applicationnumber$/,/^referencenumber$/],
       applicationYear:[/^申請年度$/,/^年度$/,/^applicationyear$/],
       applicationDate:[/^申請日$/,/^申請年月日$/,/^applicationdate$/,/^dateofapplication$/],
@@ -270,6 +271,7 @@
     const counts=cargoRows.map(x=>x.count).filter(Number.isFinite);
     const identity=applicationIdentity(found.refNo?.value||'',found.applicationYear?.value||'',found.applicationDate?.value||'');
     return {
+      routeNeedsPortConfirmation:found.loadingPort?.label==='船積地'||found.dischargePort?.label==='陸揚地',
       loadingPort:found.loadingPort?.value||'',dischargePort:found.dischargePort?.value||'',refNo:found.refNo?.value||'',containerNo:found.containerNo?.value||'',
       applicationYear:identity.applicationYear,applicationNumber:identity.applicationNumber,applicationDate:identity.applicationDate,
       cargoName:names.slice(0,5).join('／')||found.cargoName?.value||'',unNumbers:[...new Set(cargoRows.map(x=>x.un).filter(Boolean))].join('、'),packageCount:counts.length?counts.reduce((a,b)=>a+b,0):NaN,
@@ -367,7 +369,13 @@
       $('ctuExcelResult').hidden=false;
       $('ctuExcelStatus').textContent='Excel申請書を読み込み、入力欄へ反映しました。Excel原本は保存せず、一時解析データを破棄しました。自動取得値を申請書原本で確認してください。';
       $('ctuExcelStatus').className='import-status is-ok';
-      if(fields.loadingPort&&fields.dischargePort)applyRoute(true);
+      if(fields.loadingPort&&fields.dischargePort){
+        if(fields.routeNeedsPortConfirmation){
+          state.routeEstimate=null;
+          $('routeEstimate').textContent='申請書の船積地・陸揚地を転記しました。実際の船積港・陸揚港を確認し、必要な場合だけ「航路を推定して反映」を押してください。';
+          $('routeEstimate').hidden=false;
+        }else applyRoute(true);
+      }
       emit('sk:ctu-excel-imported',{fields:state.fields,routeEstimate:state.routeEstimate||null});
     }catch(error){
       $('ctuExcelStatus').textContent=error.message||'Excel申請書を読み取れませんでした。';$('ctuExcelStatus').className='import-status is-error';

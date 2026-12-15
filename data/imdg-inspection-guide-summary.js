@@ -1,6 +1,6 @@
 window.IMDG_INSPECTION_GUIDE_SUMMARY = {
   "title": "IMDGコードに基づく検査・検品業務に関する資料（初版）AI要約",
-  "sourceNote": "元資料129ページを6分野に再構成し、概要、判断の流れ、よくある誤り、現場での確認事項を整理します。図・写真・表は、実務上重要なページを追加しています。各ページは1カードで表示し、クリックして拡大確認できます。",
+  "sourceNote": "元資料129ページを6分野に再構成し、概要、判断の流れ、よくある誤り、現場での確認事項を整理します。図・写真・表は参照ページのみを示し、画像は公開許諾を確認できていないため掲載していません。",
   "caution": "AI要約は理解を補助する参考情報です。実務判断では、危規則・危告示・IMDG Code最新版および所轄当局の通達を確認してください。",
   "categories": {
     "legal-framework": "法規制と基本体系",
@@ -30,7 +30,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-7.jpg",
           "page": 7,
           "caption": "国際規制と国内法令の体系図",
           "summary": "国際規制と国内法令の体系図は、複数の法令・国際規則・関係者の役割を一つの図で整理したものです。どの規定が上位・補助・実施基準に当たるかを把握し、確認漏れを防ぐために使用します。",
@@ -41,7 +40,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-8.jpg",
           "page": 8,
           "caption": "危険物の形態と危険物標札の例",
           "summary": "危険物の形態と危険物標札の例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -52,7 +50,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-9.jpg",
           "page": 9,
           "caption": "違反時の事故・法的責任の例",
           "summary": "事故写真と各国の罰則例を通じ、無申告・誤申告が人命、船舶、貨物、事業継続に及ぼす影響を確認します。",
@@ -63,7 +60,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-11.jpg",
           "page": 11,
           "caption": "不適合事例と収納・固定不良の写真",
           "summary": "火災事故と、ドラム・IBC等の不適切な収納・固定例を示しています。現物の損傷、漏れ、移動防止措置を確認します。",
@@ -74,7 +70,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-12.jpg",
           "page": 12,
           "caption": "IMDG Codeの巻構成と対象者",
           "summary": "IMDG Codeの巻構成と対象者は、担当者の職務と必要な教育内容の対応を示します。実際の担当業務に合った訓練が実施され、記録が保存されているかを確認します。",
@@ -85,7 +80,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-13.jpg",
           "page": 13,
           "caption": "改正周期と移行期間の図",
           "summary": "改正周期と移行期間の図は、改正版の発行、任意適用、強制適用の時期を示します。検査時点で使用すべき版と移行期間の扱いを確認します。",
@@ -128,7 +122,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-16.jpg",
           "page": 16,
           "caption": "SOLAS・MARPOL・CSCの関係",
           "summary": "SOLAS・MARPOL・CSCの関係は、複数の法令・国際規則・関係者の役割を一つの図で整理したものです。どの規定が上位・補助・実施基準に当たるかを把握し、確認漏れを防ぐために使用します。",
@@ -139,7 +132,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-17.jpg",
           "page": 17,
           "caption": "所轄官庁・承認・免除の整理",
           "summary": "所轄官庁、所轄当局、承認、免除の役割と適用条件を整理したページです。文書の発行者、対象、期限、条件を確認します。",
@@ -150,7 +142,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-18.jpg",
           "page": 18,
           "caption": "所轄官庁、承認、免除に関する説明",
           "summary": "所轄官庁、承認、免除に関する説明を元資料の図・写真・表として示しています。図中の注記、凡例、数値、条件を本文と照合し、検査対象に当てはめて確認します。",
@@ -161,7 +152,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-20.jpg",
           "page": 20,
           "caption": "定義・測定単位・略語の参照表",
           "summary": "IMDG Codeで使用する定義、単位、略語を表で確認できます。数値や略語の読み違いを防ぐために使用します。",
@@ -172,7 +162,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-21.jpg",
           "page": 21,
           "caption": "訓練と関係者の例",
           "summary": "訓練と関係者の例は、複数の法令・国際規則・関係者の役割を一つの図で整理したものです。どの規定が上位・補助・実施基準に当たるかを把握し、確認漏れを防ぐために使用します。",
@@ -183,7 +172,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-23.jpg",
           "page": 23,
           "caption": "重大影響危険物の一覧表",
           "summary": "保安管理を強化すべき重大影響危険物を等級・区分別に示した表です。対象貨物の該当性と追加保安措置を確認します。",
@@ -194,7 +182,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-24.jpg",
           "page": 24,
           "caption": "貨物輸送ユニットと放射性物質の例",
           "summary": "貨物輸送ユニットと放射性物質の例を元資料の図・写真・表として示しています。図中の注記、凡例、数値、条件を本文と照合し、検査対象に当てはめて確認します。",
@@ -237,7 +224,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-26.jpg",
           "page": 26,
           "caption": "危険物分類の概要と輸送形態",
           "summary": "危険物分類の概要と輸送形態を元資料の図・写真・表として示しています。図中の注記、凡例、数値、条件を本文と照合し、検査対象に当てはめて確認します。",
@@ -248,7 +234,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-27.jpg",
           "page": 27,
           "caption": "危険等級と標札の全体一覧",
           "summary": "等級1から9までの危険等級と代表的な標札を一覧で確認できます。主危険性と副次危険性の表示を照合します。",
@@ -259,7 +244,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-31.jpg",
           "page": 31,
           "caption": "危険等級の分類表",
           "summary": "危険等級の分類表は、条件を縦横の項目で照合する表です。行・列・脚注・例外条件を崩さず読み、対象貨物に該当する交点と追加規定を確認します。",
@@ -270,7 +254,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-34.jpg",
           "page": 34,
           "caption": "高圧ガスの区分と標札例",
           "summary": "等級2の高圧ガスについて、区分2.1、2.2、2.3の標札例と分類の考え方を確認できます。",
@@ -281,7 +264,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-38.jpg",
           "page": 38,
           "caption": "酸化性物質・有機過酸化物の標札例",
           "summary": "等級5.1と5.2の標札及び危険性の違いを確認できます。熱源、汚染、混触危険にも注意します。",
@@ -292,7 +274,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-40.jpg",
           "page": 40,
           "caption": "毒物・病毒をうつしやすい物質の標札例",
           "summary": "等級6.1と6.2の標札及び取扱上の違いを示しています。内容物、表示、漏えい対策を確認します。",
@@ -303,7 +284,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-44.jpg",
           "page": 44,
           "caption": "海洋汚染物質マークの例",
           "summary": "海洋汚染物質マークの例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -314,7 +294,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-45.jpg",
           "page": 45,
           "caption": "海洋汚染物質の判定表とマーク",
           "summary": "海洋汚染物質の判定基準、表示マーク、適用条件をまとめたページです。危険物リストとSDSを照合します。",
@@ -325,7 +304,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-47.jpg",
           "page": 47,
           "caption": "国連番号と正式輸送品名の考え方",
           "summary": "国連番号と正式輸送品名の考え方は、国連番号と正式輸送品名を危険物リストから特定・補足する考え方を示します。商品名や略称ではなく、分類・技術名・特別規定を含めて確認します。",
@@ -336,7 +314,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-49.jpg",
           "page": 49,
           "caption": "正式輸送品名の選定表",
           "summary": "個別品名、包括品名、N.O.S.品名などの選定関係を表で確認できます。商品名ではなく適切な正式輸送品名を選びます。",
@@ -347,7 +324,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-50.jpg",
           "page": 50,
           "caption": "正式輸送品名を補足する表示例",
           "summary": "正式輸送品名を補足する表示例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -391,7 +367,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-54.jpg",
           "page": 54,
           "caption": "容器包装の一般要件と現物例",
           "summary": "ドラム、缶、箱などの容器例と一般要件を示しています。内容物との適合性、閉鎖、漏れ、損傷を確認します。",
@@ -402,7 +377,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-55.jpg",
           "page": 55,
           "caption": "容器包装コードの一覧表",
           "summary": "容器種類とコードの対応表です。包装要件で指定されたコードを現物の容器形態と照合します。",
@@ -413,7 +387,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-57.jpg",
           "page": 57,
           "caption": "容器包装と国連試験の例",
           "summary": "容器包装と国連試験の例は、使用できる容器・包装・タンク形態と、その選択条件を視覚化しています。材質、容量・質量、性能試験、追加規定、内容物との適合性を本文と照合します。",
@@ -424,7 +397,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-58.jpg",
           "page": 58,
           "caption": "国連包装マークの実例",
           "summary": "容器に表示された国連包装マークの実例を示しています。刻印・印字の位置、判読性、承認情報を確認します。",
@@ -435,7 +407,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-59.jpg",
           "page": 59,
           "caption": "単一容器・組合せ容器のコード表",
           "summary": "ドラム、ジェリカン、箱等の写真と包装コード表を併記しています。指定包装との一致を確認します。",
@@ -446,7 +417,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-62.jpg",
           "page": 62,
           "caption": "IBCの国連包装マークと種類",
           "summary": "IBCの表示例、構造形式、コードを確認できます。定期検査、最大総質量、製造情報も照合します。",
@@ -457,7 +427,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-63.jpg",
           "page": 63,
           "caption": "包装の選択手順とコード表",
           "summary": "包装の選択手順とコード表は、条件を縦横の項目で照合する表です。行・列・脚注・例外条件を崩さず読み、対象貨物に該当する交点と追加規定を確認します。",
@@ -468,7 +437,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-66.jpg",
           "page": 66,
           "caption": "ポータブルタンク・MEGCの規定例",
           "summary": "ポータブルタンク・MEGCの規定例は、使用できる容器・包装・タンク形態と、その選択条件を視覚化しています。材質、容量・質量、性能試験、追加規定、内容物との適合性を本文と照合します。",
@@ -479,7 +447,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-67.jpg",
           "page": 67,
           "caption": "組合せ容器・救済容器の収納例",
           "summary": "内装容器を外装容器へ収納する例や緩衝材の状態を写真で確認できます。移動防止と破損防止を確認します。",
@@ -490,7 +457,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-68.jpg",
           "page": 68,
           "caption": "ポータブルタンク・MEGCの外観例",
           "summary": "ポータブルタンク、MEGC等の外観と構造例です。タンクコード、表示、付属設備、検査状態を確認します。",
@@ -501,7 +467,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-69.jpg",
           "page": 69,
           "caption": "タンク・バルク輸送形態の例",
           "summary": "タンク・バルク輸送形態の例は、使用できる容器・包装・タンク形態と、その選択条件を視覚化しています。材質、容量・質量、性能試験、追加規定、内容物との適合性を本文と照合します。",
@@ -512,7 +477,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-70.jpg",
           "page": 70,
           "caption": "バルクコンテナの形態例",
           "summary": "フレキシブル・剛性バルクコンテナ等の形態例です。BKコード、構造、閉鎖、内容物適合性を確認します。",
@@ -556,7 +520,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-73.jpg",
           "page": 73,
           "caption": "マーク・ラベルの不適合例",
           "summary": "廃棄物表示、海洋汚染物質マーク等の表示例を示しています。誤表示、欠落、不要表示の残存を確認します。",
@@ -567,7 +530,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-74.jpg",
           "page": 74,
           "caption": "容器包装へのマーク・ラベル表示例",
           "summary": "容器包装へのマーク・ラベル表示例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -578,7 +540,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-75.jpg",
           "page": 75,
           "caption": "オーバーパックの表示例",
           "summary": "オーバーパック表示と内部容器の標札・国連番号の見え方を示しています。OVERPACK表示の要否を確認します。",
@@ -589,7 +550,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-76.jpg",
           "page": 76,
           "caption": "少量危険物・微量危険物マーク",
           "summary": "少量危険物及び微量危険物のマーク形状と寸法を示しています。数量条件と包装条件も照合します。",
@@ -600,7 +560,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-77.jpg",
           "page": 77,
           "caption": "等級1のプラカード適用表",
           "summary": "火薬類の区分、隔離区分、プラカードの対応を表で確認できます。",
@@ -611,7 +570,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-83.jpg",
           "page": 83,
           "caption": "少量危険物・微量危険物の表示表",
           "summary": "少量危険物・微量危険物の表示表は、条件を縦横の項目で照合する表です。行・列・脚注・例外条件を崩さず読み、対象貨物に該当する交点と追加規定を確認します。",
@@ -622,7 +580,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-84.jpg",
           "page": 84,
           "caption": "追加マークの実例",
           "summary": "高温物質、燻蒸、環境有害性、方向性矢印など追加マークの例を示しています。",
@@ -633,7 +590,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-85.jpg",
           "page": 85,
           "caption": "リチウム電池等の表示例",
           "summary": "リチウム電池等の表示例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -644,7 +600,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-87.jpg",
           "page": 87,
           "caption": "CTUへのプラカード表示位置の写真",
           "summary": "コンテナ・タンク等へのプラカード表示位置を写真で確認できます。四側面の配置と視認性を確認します。",
@@ -655,7 +610,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-88.jpg",
           "page": 88,
           "caption": "国連番号・正式輸送品名の表示位置",
           "summary": "コンテナとタンクへの国連番号や正式輸送品名の表示例です。適用条件と表示方法を確認します。",
@@ -666,7 +620,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-89.jpg",
           "page": 89,
           "caption": "高温物質・海洋汚染物質等の追加表示",
           "summary": "高温物質、海洋汚染物質、その他追加マークの組合せ例を確認できます。",
@@ -677,7 +630,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-90.jpg",
           "page": 90,
           "caption": "追加警告マークの例",
           "summary": "追加警告マークの例は、必要なマーク・ラベル・標札の形状、組合せ、配置を示した例です。内容物情報との一致、サイズ、視認性、耐久性、不要表示の残存を確認します。",
@@ -688,7 +640,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-94.jpg",
           "page": 94,
           "caption": "危険物輸送文書の記載例",
           "summary": "危険物輸送文書の記載例は、危険物輸送文書または収納証明に必要な記載内容と流れを示します。国連番号、正式輸送品名、分類、数量、署名等が現物・申請情報と一致するかを確認します。",
@@ -699,7 +650,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-98.jpg",
           "page": 98,
           "caption": "コンテナ収納証明に関する説明",
           "summary": "コンテナ収納証明に関する説明は、CTU・船上での配置、固定、隔離、構造安全を示す実務図です。荷重分布、空隙、固縛、扉付近、損傷、隔離距離を現物と照合します。",
@@ -745,7 +695,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
       ],
       "images": [
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-97.jpg",
           "page": 97,
           "caption": "危険物の積載状態の写真例",
           "summary": "倉庫・コンテナ内の積載例を示しています。転倒、移動、荷崩れ、損傷、混触の危険を確認します。",
@@ -756,7 +705,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-103.jpg",
           "page": 103,
           "caption": "積載方法と船型の例",
           "summary": "積載方法と船型の例は、CTU・船上での配置、固定、隔離、構造安全を示す実務図です。荷重分布、空隙、固縛、扉付近、損傷、隔離距離を現物と照合します。",
@@ -767,7 +715,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-104.jpg",
           "page": 104,
           "caption": "積載区分・積載方法の色分け表",
           "summary": "積載区分や船種別の取扱いを色分けした表です。対象貨物のコードと船型条件を照合します。",
@@ -778,7 +725,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-107.jpg",
           "page": 107,
           "caption": "隔離用語と船上配置の例",
           "summary": "隔離用語と船上配置の例は、CTU・船上での配置、固定、隔離、構造安全を示す実務図です。荷重分布、空隙、固縛、扉付近、損傷、隔離距離を現物と照合します。",
@@ -789,7 +735,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-108.jpg",
           "page": 108,
           "caption": "隔離用語と距離の図解",
           "summary": "隔離用語ごとの船上配置と距離の考え方を図で示しています。貨物間の隔離方法を確認します。",
@@ -800,7 +745,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-109.jpg",
           "page": 109,
           "caption": "危険等級別隔離表",
           "summary": "危険等級同士の隔離関係を色分けしたマトリクス表です。交点と注記を確認します。",
@@ -811,7 +755,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-111.jpg",
           "page": 111,
           "caption": "隔離表の例",
           "summary": "隔離表の例は、条件を縦横の項目で照合する表です。行・列・脚注・例外条件を崩さず読み、対象貨物に該当する交点と追加規定を確認します。",
@@ -822,7 +765,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-112.jpg",
           "page": 112,
           "caption": "SG隔離コード一覧",
           "summary": "SGコードと適用内容の一覧表です。危険物リストのコードから追加隔離条件を確認します。",
@@ -833,7 +775,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-114.jpg",
           "page": 114,
           "caption": "SGG隔離グループ一覧",
           "summary": "物質群ごとの隔離グループとコードを一覧で確認できます。品名とグループ該当性を照合します。",
@@ -844,7 +785,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-116.jpg",
           "page": 116,
           "caption": "貨物輸送ユニットの収納例",
           "summary": "貨物輸送ユニットの収納例は、CTU・船上での配置、固定、隔離、構造安全を示す実務図です。荷重分布、空隙、固縛、扉付近、損傷、隔離距離を現物と照合します。",
@@ -855,7 +795,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-118.jpg",
           "page": 118,
           "caption": "CTUの点検・収納不良例",
           "summary": "貨物輸送ユニットの外観点検と収納状態の写真例です。構造損傷、汚染、固定、扉周辺を確認します。",
@@ -866,7 +805,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-119.jpg",
           "page": 119,
           "caption": "CSCとコンテナ安全確認",
           "summary": "CSCとコンテナ安全確認は、CTU・船上での配置、固定、隔離、構造安全を示す実務図です。荷重分布、空隙、固縛、扉付近、損傷、隔離距離を現物と照合します。",
@@ -877,7 +815,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-121.jpg",
           "page": 121,
           "caption": "CSC安全承認プレートの確認例",
           "summary": "CSC安全承認プレートとコンテナ承認情報の例です。有効な検査方式とプレート記載事項を確認します。",
@@ -888,7 +825,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-122.jpg",
           "page": 122,
           "caption": "船上緊急対応手順の説明",
           "summary": "船上緊急対応手順の説明は、火災・漏えい等の緊急時に取るべき初動と参照情報を整理したものです。対象物質のEmS等と船内・事業所手順を事前に対応付けます。",
@@ -899,7 +835,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-123.jpg",
           "page": 123,
           "caption": "船上緊急対応・EmSの参照例",
           "summary": "危険物事故時の船上対応とEmS参照の考え方を示しています。火災・漏えい時の手順を確認します。",
@@ -910,7 +845,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-126.jpg",
           "page": 126,
           "caption": "港湾区域の危険物取扱表",
           "summary": "港湾区域の危険物取扱表は、条件を縦横の項目で照合する表です。行・列・脚注・例外条件を崩さず読み、対象貨物に該当する交点と追加規定を確認します。",
@@ -921,7 +855,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-127.jpg",
           "page": 127,
           "caption": "港湾区域での危険物取扱い例",
           "summary": "港湾施設・船舶での危険物取扱い写真と管理事項を示しています。保管、荷役、緊急体制を確認します。",
@@ -932,7 +865,6 @@ window.IMDG_INSPECTION_GUIDE_SUMMARY = {
           ]
         },
         {
-          "src": "../assets/reference-images/imdg-inspection-guide/page-129.jpg",
           "page": 129,
           "caption": "港湾での火災・漏えい事故例",
           "summary": "港湾区域の火災・漏えい事例写真です。事故時の初動、区域規制、消防・関係機関との連携を確認します。",
