@@ -68,8 +68,16 @@
   const fillOfficeOptions = select => {
     if (!select) return;
     select.innerHTML = offices.length
-      ? offices.map(office => `<option value="${esc(office.office_id)}">${esc(office.block_name || "")}｜${esc(office.office_name || "所属未設定")}</option>`).join("")
+      ? '<option value="">所属事業所を選択してください</option>' + offices.map(office => `<option value="${esc(office.office_id)}">${esc(office.block_name || "")}｜${esc(office.office_name || "所属未設定")}</option>`).join("")
       : '<option value="">所属事業所を取得できません</option>';
+  };
+
+  const selectedOfficeForRole = (role, selected) => {
+    if (!roleNeedsOffice(role)) return null;
+    const officeId = me.role === "office-admin" ? (me.officeId || me.office_id || "") : selected;
+    if (!offices.length) throw new Error("所属事業所を取得できません。再読込し、接続状態を確認してください。");
+    if (!offices.some(office => office.office_id === officeId)) throw new Error("所属事業所を選択してください。");
+    return officeId;
   };
 
   const renderUsers = data => {
@@ -170,7 +178,7 @@
         displayName: elements.displayName.value,
         initialPassword: elements.initialPassword.value,
         role: elements.role.value,
-        officeId: elements.officeId.value || null,
+        officeId: selectedOfficeForRole(elements.role.value, elements.officeId.value),
         email: elements.email.value || null
       });
       event.currentTarget.reset();
@@ -191,7 +199,7 @@
       elements.editLoginId.value = user.login_id || user.loginId || "";
       elements.editDisplayName.value = user.display_name || user.displayName || "";
       elements.editRole.value = user.role;
-      elements.editOfficeId.value = user.office_id || user.officeId || offices[0]?.office_id || "";
+      elements.editOfficeId.value = user.office_id || user.officeId || "";
       elements.editOfficeId.disabled = me.role === "office-admin" || !roleNeedsOffice(user.role);
       elements.editDialog.showModal();
       return;
@@ -230,7 +238,7 @@
         loginId: elements.editLoginId.value.trim(),
         displayName: elements.editDisplayName.value.trim(),
         role: elements.editRole.value,
-        officeId: roleNeedsOffice(elements.editRole.value) ? elements.editOfficeId.value : null
+        officeId: selectedOfficeForRole(elements.editRole.value, elements.editOfficeId.value)
       });
       elements.editDialog.close();
       await load();
@@ -251,7 +259,7 @@
   elements.filterForm.addEventListener("submit", event => { event.preventDefault(); page = 1; load(); });
   elements.prevPage.addEventListener("click", () => { if (page > 1) { page -= 1; load(); } });
   elements.nextPage.addEventListener("click", () => { if (page < pageCount) { page += 1; load(); } });
-  elements.reload.addEventListener("click", load);
+  elements.reload.addEventListener("click", () => { location.reload(); });
   elements.role.addEventListener("change", () => { elements.officeId.disabled = me.role === "office-admin" || !roleNeedsOffice(elements.role.value); });
   elements.editRole.addEventListener("change", () => { elements.editOfficeId.disabled = me.role === "office-admin" || !roleNeedsOffice(elements.editRole.value); });
 
