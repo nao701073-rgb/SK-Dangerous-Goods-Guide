@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  if (location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname)) return;
   const registry = window.REGULATION_RELEASE_REGISTRY || { policy: {}, releases: [] };
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#039;");

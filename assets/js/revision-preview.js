@@ -1,5 +1,6 @@
 (()=>{
   'use strict';
+  if (location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname)) return;
   const PREVIEW_KEY='iss-structured-data-preview-v1';
   const REVIEW_KEY='iss-structured-data-preview-reviews-v1';
   const $=id=>document.getElementById(id);

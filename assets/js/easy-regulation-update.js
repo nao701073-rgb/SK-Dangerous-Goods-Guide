@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  if (location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname)) return;
   const form = document.getElementById("easyUpdateForm");
   if (!form) return;
   const result = document.getElementById("easyUpdateResult");

@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  if (location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname)) return;
   const regulations = Array.isArray(window.REGULATION_REGISTRY) ? window.REGULATION_REGISTRY : [];
   const revisions = window.REGULATION_REVISION_REGISTRY?.revisions || [];
   const byId = new Map(regulations.map(item => [item.regulationId, item]));

@@ -4,7 +4,7 @@
   <meta name="sk-build" content="v1.3">
   <script src="../data/build-manifest.js?v=130"></script>
   <link rel="stylesheet" href="../assets/css/version-guard.css?v=542"><script src="../assets/js/auth-bootstrap.js?v=388"></script>
-<script src="../assets/js/structured-data-overrides.js?v=381"></script>
+<script src="../assets/js/structured-data-overrides.js?v=20261215-public6"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>法令改正・データ更新管理｜検査・検品業務サポートシステム</title>
@@ -31,7 +31,15 @@
   <div class="sk-v1338-title">法令改正・データ更新管理</div>
   <div class="sk-v1338-actions"><a class="sk-current-user-link" href="settings.html" aria-label="ユーザー設定を開く" title="ユーザー設定を開く"><span class="sk-current-user-avatar" aria-hidden="true">利</span><span class="sk-current-user-name">利用者</span></a></div>
 </header>
-  <main class="main-content revision-page">
+    <main class="main-content revision-page" data-sk-regulation-public hidden>
+    <section class="panel">
+      <div class="panel-heading"><h1>公開版では法令の参照のみ行えます</h1></div>
+      <div class="panel-body"><p>改訂候補の登録・原典照合・承認・公開反映、案件ごとの判定根拠の正式保存には、権限のある業務サーバーへの接続が必要です。この画面に案件資料を入力・アップロードしないでください。</p>
+        <a class="primary-button" href="regulations.html">関連法令と公式出典へ戻る</a>
+      </div>
+    </section>
+  </main>
+<main class="main-content revision-page" data-sk-regulation-office hidden inert>
     <div class="part503-actions" style="margin-bottom:14px"><a class="primary-action" href="regulation-approval-admin.html">中央サーバーの原典照合・承認管理を開く</a></div>
 
     <section class="revision-hero">
@@ -173,10 +181,10 @@
   <script src="../data/regulation-revision-registry.js"></script>
   <script src="../data/regulation-impact-registry.js"></script>
   <script src="../data/regulation-release-registry.js"></script>
-  <script src="../assets/js/easy-regulation-update.js?v=189"></script>
-  <script src="../assets/js/structured-data-update-center.js?v=380"></script>
-  <script src="../assets/js/regulation-update-admin.js?v=189"></script>
-  <script src="../assets/js/regulation-release-admin.js"></script>
+  <script src="../assets/js/easy-regulation-update.js?v=20261215-public6"></script>
+  <script src="../assets/js/structured-data-update-center.js?v=20261215-public6"></script>
+  <script src="../assets/js/regulation-update-admin.js?v=20261215-public6"></script>
+  <script src="../assets/js/regulation-release-admin.js?v=20261215-public6"></script>
   <script src="../assets/js/system-shell.js?v=508"></script>
 <script src="../assets/js/role-access.js?v=503"></script><script src="../assets/js/usage-tracking.js?v=222"></script>
 <script src="../assets/js/version-guard.js?v=131"></script>

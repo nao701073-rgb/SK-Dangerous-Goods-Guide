@@ -1,5 +1,6 @@
 (()=>{
   'use strict';
+  if (location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname)) return;
   const $=id=>document.getElementById(id);
   if(!$('structuredUpdateCenter')) return;
   const STORAGE_KEY='iss-structured-update-history-v1';

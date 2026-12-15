@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../assets/css/system-layout.css">
   <link rel="stylesheet" href="../assets/css/admin-tools.css">
   <link rel="stylesheet" href="../assets/css/revision-preview.css?v=381">
-  <script src="../assets/js/structured-data-overrides.js?v=381"></script>
+  <script src="../assets/js/structured-data-overrides.js?v=20261215-public6"></script>
 <link rel="stylesheet" href="../assets/css/design-system-review.css?v=508">
 
 <link rel="stylesheet" href="../assets/css/v101-ui.css?v=101">
@@ -31,7 +31,15 @@
   <div class="sk-v1338-title">改正検証プレビュー</div>
   <div class="sk-v1338-actions"><a class="sk-current-user-link" href="settings.html" aria-label="ユーザー設定を開く" title="ユーザー設定を開く"><span class="sk-current-user-avatar" aria-hidden="true">利</span><span class="sk-current-user-name">利用者</span></a></div>
 </header>
-  <main class="main-content revision-preview-page">
+    <main class="main-content revision-page" data-sk-regulation-public hidden>
+    <section class="panel">
+      <div class="panel-heading"><h1>公開版では法令の参照のみ行えます</h1></div>
+      <div class="panel-body"><p>改訂候補の登録・原典照合・承認・公開反映、案件ごとの判定根拠の正式保存には、権限のある業務サーバーへの接続が必要です。この画面に案件資料を入力・アップロードしないでください。</p>
+        <a class="primary-button" href="regulations.html">関連法令と公式出典へ戻る</a>
+      </div>
+    </section>
+  </main>
+<main class="main-content revision-preview-page" data-sk-regulation-office hidden inert>
     <section class="preview-alert"><strong>本番未反映</strong><p>この画面と改正検証者アカウントの各機能には、更新候補データが一時的に反映されます。一般利用者が参照する本番データは変更されません。</p></section>
     <section class="panel"><div class="panel-heading"><h2>更新候補一覧</h2><button id="reloadPreview" type="button">再読込</button></div><div id="candidateList" class="candidate-list"></div></section>
     <section class="panel"><div class="panel-heading"><h2>確認する機能</h2></div><div class="preview-link-grid">
@@ -47,7 +55,7 @@
   <script src="../assets/js/storage.js"></script>
   <script src="../assets/js/api-client.js?v=508"></script>
   <script src="../assets/js/role-access.js?v=503"></script>
-  <script src="../assets/js/revision-preview.js?v=381"></script>
+  <script src="../assets/js/revision-preview.js?v=20261215-public6"></script>
   <script src="../assets/js/office-feature-gates.js?v=382"></script>
   <script src="../assets/js/session-guard.js?v=508"></script>
 <script src="../assets/js/version-guard.js?v=131"></script>

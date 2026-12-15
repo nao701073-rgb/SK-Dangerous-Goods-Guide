@@ -1,5 +1,21 @@
 (()=>{
   'use strict';
+  const publicReference=location.hostname.toLowerCase()==='nao701073-rgb.github.io' && /^\/SK-Dangerous-Goods-Guide(?:\/|$)/i.test(location.pathname);
+  if(publicReference){
+    // Published data only on GitHub Pages. Existing local drafts are ignored, not deleted.
+    document.documentElement.dataset.skRegulationReferenceOnly='1';
+    window.ISSStructuredData=Object.freeze({getActive:()=>({}),getPreview:()=>({}),isPreviewMode:()=>false,getReviews:()=>({}),clear:()=>{}});
+    const showPublishedMode=()=>{
+      document.querySelectorAll('[data-sk-regulation-office]').forEach(el=>{el.hidden=true;el.inert=true;el.style.setProperty('display','none','important')});
+      document.querySelectorAll('[data-sk-regulation-public]').forEach(el=>{el.hidden=false});
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',showPublishedMode,{once:true});else showPublishedMode();
+    return;
+  }
+  const revealOfficeView=()=>{
+    document.querySelectorAll('main[data-sk-regulation-office]').forEach(el=>{el.hidden=false;el.inert=false});
+  };
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',revealOfficeView,{once:true});else revealOfficeView();
   const ACTIVE_KEY='iss-structured-data-overrides-v1';
   const PREVIEW_KEY='iss-structured-data-preview-v1';
   const REVIEW_KEY='iss-structured-data-preview-reviews-v1';

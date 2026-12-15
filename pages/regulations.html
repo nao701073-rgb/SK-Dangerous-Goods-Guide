@@ -4,7 +4,7 @@
   <meta name="sk-build" content="v1.3">
   <script src="../data/build-manifest.js?v=130"></script>
   <link rel="stylesheet" href="../assets/css/version-guard.css?v=542"><script src="../assets/js/auth-bootstrap.js?v=388"></script>
-<script src="../assets/js/structured-data-overrides.js?v=381"></script>
+<script src="../assets/js/structured-data-overrides.js?v=20261215-public6"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>国内法令・国際規則｜検査・検品業務サポートシステム</title>
@@ -35,6 +35,9 @@
 </header>
 
   <main class="main-content regulations-page">
+    <section class="regulation-section" data-sk-regulation-public hidden>
+      <article class="cross-reference-card"><h2>公開版は参照専用です</h2><p>下記の公式出典と収録資料を確認できます。版の登録・承認、公開反映、案件判定根拠の正式保存は業務サーバーで行います。公開版には、端末に保存された未承認の更新案を反映しません。</p></article>
+    </section>
 <section class="regulation-section">
       <div class="section-heading">
         <div>
@@ -53,7 +56,7 @@
       <div id="internationalRegulations" class="regulation-grid"></div>
     </section>
 
-    <section class="regulation-section" data-roles="safety-environment-admin,safety-environment-director,safety-environment-staff,validator,revision-validator">
+    <section class="regulation-section" data-sk-regulation-office data-roles="safety-environment-admin,safety-environment-director,safety-environment-staff,validator,revision-validator">
       <article class="cross-reference-card">
         <h2>法令改正・データ更新管理</h2>
         <p>新しい危規則、危告示、IMDG Code、その他の法令PDFを版管理し、差分確認・承認後にデータベースへ反映します。</p>
@@ -61,7 +64,7 @@
       </article>
     </section>
 
-    <section class="regulation-section" data-roles="safety-environment-admin,safety-environment-director,safety-environment-staff,validator,revision-validator">
+    <section class="regulation-section" data-sk-regulation-office data-roles="safety-environment-admin,safety-environment-director,safety-environment-staff,validator,revision-validator">
       <article class="cross-reference-card">
         <h2>案件判定根拠スナップショット</h2>
         <p>案件時点で採用した法令版、原本PDF、構造化データ、判定根拠を固定保存し、改正後も当時の判断を再現します。</p>
